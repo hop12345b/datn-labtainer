@@ -1,20 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-vpn_fingerprint_analyzer.py
-
-Công cụ phân tích dấu vân tay VPN thụ động trên PCAP bằng TShark 4.2.2.
-
-The unit of analysis is one PCAP = one capture/session.  The tool does not
-turn packets into independent training samples, does not inspect decrypted
-content, and does not claim to identify a user, violation, or website.  Its
-rules are conservative, evidence-based, and UNCALIBRATED design rules; any
-score is an auditable prioritisation signal, not an enterprise performance
-claim.
-
-Chỉ dùng Python 3 standard library; TShark 4.2.2 phải có trong PATH.
-"""
-
 from __future__ import annotations
 
 import argparse
